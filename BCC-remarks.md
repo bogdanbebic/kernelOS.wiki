@@ -36,7 +36,7 @@ ne izvrsi, tj. dok se ne vrati iz te funkcije
 ## bcc (kompajler)
 
 * Ime fajla ne sme da bude duze od 8 karaktera,  
-ne racunajuci ektenziju fajla, ime klase moze biti  
+ne racunajuci ekstenziju fajla, ime klase moze biti  
 proizvoljne duzine
 
 * bcc *verovatno* kompajlira fajlove u leksikografskom poretku,  
