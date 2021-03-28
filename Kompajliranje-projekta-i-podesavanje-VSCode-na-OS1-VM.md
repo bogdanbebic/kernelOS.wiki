@@ -112,5 +112,5 @@ U Visual Studio Code se mogu podesiti precice na tastaturi za razne stvari,
 mislim da je za build default ctrl+shift+B.
 
 Visual Studio Code pokrece program unutar svoje embedded konzole,
-meni je poonekad crash-ovao windows u blue screen of death, nisam siguran
+meni je ponekad crash-ovao windows u blue screen of death, nisam siguran
 da je to zbog vscode-a, ali bilo bi dobro da pokrecete program iz konzole.
